@@ -1,0 +1,85 @@
+# =========================
+# 🔹 OS FILES
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# 🔹 PYTHON
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# Python logs
+*.log
+
+# =========================
+# 🔹 TESSERACT / OCR TEMP
+# =========================
+*.tmp
+*.temp
+
+# =========================
+# 🔹 OUTPUT FILES
+# =========================
+output/
+*.txt
+
+# (Optional: keep output folder but ignore files)
+# output/*
+# !output/.gitkeep
+
+# =========================
+# 🔹 JAVA (MAVEN / SPRING)
+# =========================
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven wrapper logs
+.mvn/wrapper/maven-wrapper.jar
+
+# =========================
+# 🔹 IDE FILES
+# =========================
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# VS Code
+.vscode/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# =========================
+# 🔹 NODE (if ever used)
+# =========================
+node_modules/
+
+# =========================
+# 🔹 ENV / SECRETS
+# =========================
+.env
+.env.*
+
+# =========================
+# 🔹 POPPLER / BINARIES
+# =========================
+poppler/
+tesseract/

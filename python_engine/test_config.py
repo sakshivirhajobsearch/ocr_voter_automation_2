@@ -1,0 +1,3 @@
+from config import TESSERACT_PATH, TESSDATA_PATH
+print(TESSERACT_PATH)
+print(TESSDATA_PATH)
